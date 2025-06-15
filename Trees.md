@@ -3,7 +3,7 @@
 - [x] Traversal Techniques: Pre-order, Post-order, In-order, Boundary Traversal
 - [ ] Construct Tree from: Pre-order, Post-order, In-order
 - [ ] Search Techniques: BFS, DFS
-- [ ] Determine Height, Depth, Number of Leaves, Diameter
+- [x] Determine Height, Depth, Number of Leaves, Diameter
 - [ ] Is Balanced?
 - [ ] Is Symmetric?
 - [ ] Children Sum Property (Value at node is the sum of values of child nodes)
