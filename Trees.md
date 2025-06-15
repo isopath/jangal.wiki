@@ -4,7 +4,7 @@
 - [ ] Construct Tree from: Pre-order, Post-order, In-order
 - [ ] Search Techniques: BFS, DFS
 - [x] Determine Height, Depth, Number of Leaves, Diameter
-- [ ] Is Balanced?
+- [x] Is Balanced?
 - [ ] Is Symmetric?
 - [ ] Children Sum Property (Value at node is the sum of values of child nodes)
 - [ ] Check given tree is subtree of another
