@@ -1,6 +1,6 @@
 ### Features
 
-- [ ] Traversal Techniques: Pre-order, Post-order, In-order, Boundary Traversal
+- [x] Traversal Techniques: Pre-order, Post-order, In-order, Boundary Traversal
 - [ ] Construct Tree from: Pre-order, Post-order, In-order
 - [ ] Search Techniques: BFS, DFS
 - [ ] Determine Height, Number of Leaves, Diameter
